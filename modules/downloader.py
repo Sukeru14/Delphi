@@ -1,9 +1,11 @@
 import yt_dlp
 
 def baixar_musica(link, download_path, progress_callback=None):
+    # Barra invertida dentro de expressão de f-string só é aceita a partir do Python 3.12
+    pasta = download_path.replace('\\', '/')
     ydl_opts = {
         'format': 'bestaudio/best',
-        'outtmpl': f"{download_path.replace('\\', '/')}/%(title)s.%(ext)s",
+        'outtmpl': f"{pasta}/%(title)s.%(ext)s",
         'writethumbnail': True,
         'progress_hooks': [progress_callback] if progress_callback else [],
         'postprocessors': [

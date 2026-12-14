@@ -4,11 +4,13 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
-Um aplicativo desktop moderno e modular para baixar músicas do YouTube em alta qualidade, gerenciar playlists e reproduzir áudio com suporte a atalhos globais e capas de álbuns. Desenvolvido com Python e CustomTkinter.
+Player de música desktop em Python, com biblioteca e playlists, atalhos globais (funcionam com a janela minimizada), capas de álbum e importação de áudio por link via yt-dlp. Interface em CustomTkinter, reprodução com LibVLC.
+
+*Desktop music player in Python (CustomTkinter + LibVLC) with playlists, global hotkeys, album art and audio import through yt-dlp.*
 
 ## ✨ Funcionalidades
 
-- **📥 Download de Áudio:** Baixa músicas do YouTube diretamente no formato `.mka` com metadados e capa (thumbnail) embutidos.
+- **📥 Importação de Áudio:** importa o áudio de um link (via yt-dlp) no formato `.mka`, com metadados e capa embutidos. Use apenas com conteúdo que você tem direito de baixar.
 - **🎧 Player Integrado:** Reprodução fluida usando a engine do VLC (Play, Pause, Seek, Volume).
 - **📂 Gerenciador de Biblioteca:**
   - Criação e gestão de Playlists personalizadas.
@@ -42,7 +44,7 @@ Para rodar este projeto, você precisará ter instalado no seu sistema:
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/Sukeru14/Delphi.git](https://github.com/Sukeru14/Delphi.git)
+    git clone https://github.com/Sukeru14/Delphi.git
     cd Delphi
     ```
 
